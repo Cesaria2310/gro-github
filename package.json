@@ -1,0 +1,16 @@
+{
+  "name": "plataforma-gro",
+  "version": "1.0.0",
+  "description": "Plataforma GRO - Gerenciamento de Riscos Ocupacionais com IA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["gro", "sst", "seguranca-trabalho", "ltcat", "ppp"],
+  "author": "cesaria2310",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
